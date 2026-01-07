@@ -39,12 +39,20 @@ src/main/java/com/dinet/pedidos/
 - **Java 17+** (verificar con `java --version`)
 - **Maven 3.8+** (incluido via `./mvnw`)
 - **Docker** y **Docker Compose**
+- **Git**
 
 ---
 
 ## Guía de Ejecución
 
-### Paso 1: Iniciar los servicios (PostgreSQL + Keycloak)
+### Paso 1: Clonar el repositorio
+
+```bash
+git clone https://github.com/rcarlosgr/pedidos-dinet.git
+cd pedidos-dinet
+```
+
+### Paso 2: Iniciar los servicios (PostgreSQL + Keycloak)
 
 ```bash
 docker compose up -d
@@ -59,7 +67,7 @@ Verificar el estado de los contenedores:
 docker compose ps
 ```
 
-### Paso 2: Compilar y ejecutar la aplicación
+### Paso 3: Compilar y ejecutar la aplicación
 
 ```bash
 ./mvnw clean spring-boot:run
