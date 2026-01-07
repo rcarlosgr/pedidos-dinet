@@ -1,0 +1,18 @@
+{
+  "realm": "pedidos",
+  "enabled": true,
+  "clients": [
+    {
+      "clientId": "pedidos-api",
+      "enabled": true,
+      "clientAuthenticatorType": "client-secret",
+      "secret": "pedidos-secret-123",
+      "serviceAccountsEnabled": true,
+      "standardFlowEnabled": false,
+      "directAccessGrantsEnabled": true,
+      "publicClient": false,
+      "protocol": "openid-connect"
+    }
+  ]
+}
+

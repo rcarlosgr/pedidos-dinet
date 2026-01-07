@@ -1,0 +1,13 @@
+package com.dinet.pedidos.domain.model;
+
+public enum ErrorType {
+    CLIENTE_NO_ENCONTRADO,
+    ZONA_INVALIDA,
+    FECHA_INVALIDA,
+    ESTADO_INVALIDO,
+    DUPLICADO,
+    CADENA_FRIO_NO_SOPORTADA,
+    NUMERO_PEDIDO_INVALIDO,
+    FORMATO_INVALIDO
+}
+
